@@ -10,8 +10,8 @@ hero:
   greeting: Hej, jag är
   name: Anton Holmström
   intro:
-    - Föreläsare, rådgivare och forskare i informationssäkerhet vid Luleå tekniska universitet.
-    - Informationssäkerhet är större än IT. Jag hjälper organisationer att förstå vad som faktiskt händer när tekniken sviker, och att bygga förmåga hos människorna, arbetssätten och systemen som måste fungera tillsammans.
+    - Forskare och föreläsare i informationssäkerhet vid Luleå tekniska universitet.
+    - Jag forskar om hur organisationer kan fortsätta fungera när de digitala systemen inte är tillgängliga, och hjälper kommuner, myndigheter och företag att förbereda sig innan det händer.
   primary:
     label: Boka en föreläsning
     href: /kontakt/
@@ -23,22 +23,25 @@ services:
   text: Uppläggen formas efter sammanhanget.
   items:
     - title: Föreläsningar
-      description: Kalix kommuns fyra veckor utan IT, cyberresiliens och säkerhet i vardagen.
+      description: Kalix kommuns fyra veckor utan IT, vad ledningen gör när IT ligger nere, och cybersäkerhet i vardagen.
       href: /arbeta-med-mig/#forelasningar
     - title: Dependency Mapper-workshop
-      description: En faciliterad första kartläggning av vad verksamheten vilar på.
+      description: Rita upp vilka människor, system och leverantörer verksamheten är beroende av.
       href: /arbeta-med-mig/#dependency-mapper-workshop
     - title: Rådgivande samtal
-      description: Pröva en strategi, tolka en incident eller få ett socio-tekniskt perspektiv.
+      description: Pröva en strategi, förstå vad en incident visade eller få ett annat perspektiv på ett problem.
       href: /arbeta-med-mig/#radgivning
 
 projects:
   title: Projekt
   items:
     - name: Dependency Mapper
-      description: App och arbetssätt för att koppla arbetsuppgifter till människor, system och infrastruktur.
+      description: Ett verktyg för att rita upp vilka människor, system och leverantörer arbetsuppgifterna är beroende av.
       badge: Pilot
       href: /dependency-mapper/
+    - name: KLARA AI
+      description: Förstudie om hur organisationer kan klassa information som ska användas i AI-verktyg som Copilot och ChatGPT.
+      badge: Startar 2027
 
 publications:
   title: Senaste publikationer
