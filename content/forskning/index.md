@@ -16,7 +16,8 @@ Få organisationer vet vilka system, leverantörer och personer en tjänst står
 De som kan verksamheten och de som kan tekniken behöver jobba tillsammans för att bygga en resilient organisation, men de pratar ofta förbi varandra. IT pratar om servern och verksamheten om tjänsten. Jag forskar på hur de kan få en gemensam bild att diskutera och fatta beslut utifrån.
 
 **AI och informationssäkerhet**
-När medarbetare börjar använda Copilot och ChatGPT måste de veta vilken information som får läggas in. I en förstudie som startar 2027 undersöker jag hur organisationer kan klassa information för användning i generativa AI-verktyg.
+När medarbetare börjar använda Gen AI verktyg (ChatGPT, Copilot) måste de veta vilken information som får läggas in. I förstudien KLARA AI, som startar hösten 2027 med finansiering från Tillväxtverket och Region Norrbotten, undersöker vi hur organisationer kan klassa information för användning i generativa AI-verktyg.
+
 
 Min avhandling, How is cyber resilience shaped and carried? A socio-technical perspective, bygger på fem års uppföljning av Kalix kommun efter cyberincidenten 2021. Den visar hur arbetet flyttade till människorna i verksamheten när systemen försvann. Jag disputerar i februari 2027.
 
