@@ -10,8 +10,14 @@ Dependency Mapper är ett forskningsverktyg och ett arbetssätt för att rita up
 Vad du får ut av det
 - Du ser vad som stannar. Slå ut ett system, en leverantör eller en nyckelperson i kartan och se vilka arbetsuppgifter som påverkas.
 - Du hittar de svaga punkterna i tid. Beroenden som saknar reserv syns innan en incident visar dem.
+- Kartan blir ett underlag för att göra informationsklassning och riskanalys.
 - Ledningen förstår risken. "Om det här systemet går ner stannar utbetalningarna" säger mer än en röd ruta i ett riskregister.
-- Underlaget finns kvar. Kartan blir en dokumenterad riskanalys som ni kan bygga vidare på.
+
+<figure>
+  <img width="681" height="405" alt="Beroendekarta för handläggning av ekonomiskt bistånd. Socialtjänstens verksamhetssystem är markerat som utslaget och saknar reserv. Röda streckade linjer visar hur bortfallet sprider sig till ta emot ansökan, utreda och bedöma, besluta och betala ut, och hela processen." src="https://github.com/user-attachments/assets/027c7963-4a0b-4222-9c63-7cb7b5df18a7" />
+  <figcaption>Verksamhetssystemet slås ut, och det finns ingen reserv. Det röda visar vad som stannar: alla tre arbetsuppgifterna och hela handläggningen av ekonomiskt bistånd. Kartan är ett påhittat exempel.</figcaption>
+</figure>
+
 
 ### Så jobbar vi
 Vi börjar i arbetet som måste bli gjort och frågar: vad händer om X slutar fungera? Sedan följer vi beroendena ner till system och infrastruktur, och konsekvenserna tillbaka upp till verksamheten.
