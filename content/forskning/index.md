@@ -5,15 +5,21 @@ publish: true
 lang: sv
 ---
 
-Som forskare inom informationssäkerhet undersöker jag hur organisationer kan stärka sin cyberresiliens — deras förmåga att motstå, återhämta sig från och anpassa sig efter cyberincidenter.
+Min forskning handlar om hur organisationer kan fortsätta fungera när de digitala systemen inte är tillgängliga. Målet är safe-to-fail-organisationer: verksamheter som är byggda för att tåla att något går sönder, så att ett stopp i ett system inte stoppar uppdraget.
 
-Mitt forskningsfokus ligger på att förstå och stärka cyberresiliens, med särskilt intresse för den mänskliga faktorn och balansen mellan teknik och människa. Jag arbetar med att operationalisera cyberresiliens genom att identifiera arbetssätt och strategier som gör organisationer mer motståndskraftiga mot cyberhot.
+Jag närmar mig det från tre håll:
 
-## Forskningsspår
+**Synliggöra beroenden**
+Få organisationer vet vilka system, leverantörer och personer en tjänst står och faller med, förrän något slutar fungera. Jag utvecklar Dependency Mapper, ett verktyg för att rita upp beroendena och se var verksamheten är sårbar innan det smäller.
 
-- socio-tekniska perspektiv på informationssäkerhet,
-- organisatorisk anpassning under och efter cyberincidenter,
-- verksamhetsberoenden och kontinuitet,
-- människors handlingsutrymme när ordinarie teknik inte fungerar.
+**Brygga verksamhet och IT**
+De som kan verksamheten och de som kan tekniken behöver jobba tillsammans för att bygga en resilient organisation, men de pratar ofta förbi varandra. IT pratar om servern och verksamheten om tjänsten. Jag forskar på hur de kan få en gemensam bild att diskutera och fatta beslut utifrån.
 
-[Publikationer →](/forskning/publikationer/) · [Research in English →](/en/research/)
+**AI och informationssäkerhet**
+När medarbetare börjar använda Copilot och ChatGPT måste de veta vilken information som får läggas in. I en förstudie som startar 2027 undersöker jag hur organisationer kan klassa information för användning i generativa AI-verktyg.
+
+Min avhandling, How is cyber resilience shaped and carried? A socio-technical perspective, bygger på fem års uppföljning av Kalix kommun efter cyberincidenten 2021. Den visar hur arbetet flyttade till människorna i verksamheten när systemen försvann. Jag disputerar i februari 2027.
+
+Mina publikationer finns i
+
+[Publikationer →](/forskning/publikationer/)
