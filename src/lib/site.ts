@@ -7,7 +7,7 @@ export const site = {
 export const navigation = {
   sv: [
     { href: '/arbeta-med-mig/', label: 'Arbeta med mig' },
-    { href: '/dependency-mapper/', label: 'Dependency Mapper' },
+    { href: '/projekt/', label: 'Projekt' },
     { href: '/forskning/', label: 'Forskning' },
     { href: '/om/', label: 'Om' },
     { href: '/kontakt/', label: 'Kontakt' },

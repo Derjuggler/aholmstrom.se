@@ -42,6 +42,7 @@ projects:
     - name: KLARA AI
       description: Förstudie om hur organisationer kan klassa information som ska användas i AI-verktyg som Copilot och ChatGPT.
       badge: Startar 2027
+      href: /projekt/
 
 publications:
   title: Senaste publikationer
